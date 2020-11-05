@@ -12,8 +12,7 @@ This Demo project let's you start up a scene with a character already set up for
 
 ## Featured in this demo project
 - A charecter set up for body, finger and face data streaming from Rokoko Studio
-- Virtual camera setup
-- Props ready to add to your tracker inside Rokoko Studio
+- Rokoko Prop and camera, ready to add to your tracker inside Rokoko Studio
 
 If you want to learn more about the basics of setting up your own character for streaming from Rokoko Studio to Motion Builder, take a look at the **Rokoko Studio Live Plugin for Motion Builder documentation**: https://github.com/Rokoko/rokoko-studio-live-mobu/wiki/Rokoko-Studio-Live-Plugin-for-Motion-Builder
  
