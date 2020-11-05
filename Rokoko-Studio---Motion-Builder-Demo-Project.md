@@ -21,7 +21,22 @@ If you want to learn more about the basics of setting up your own character for 
 
 ## Getting Started for Streaming
 
-Inside Motion Builder navigate to the Resources panel. Click on **Devices** and drag the **Rokoko Actor** into the scene.
+###Install the plugin
+
+Go to this GitHub link and downlaod all the files:
+https://github.com/Rokoko/rokoko-studio-live-mobu/releases/tag/2.0
+
+Now run the **Setup_RokokoMoBu_2020_0.exe** and install. 
+
+*NB! If you have motion builder running, it will ask you to close it. So remember to save before.*
+
+<img src="Images/InstallFile.PNG">
+
+###Setup the character
+
+Inside Motion Builder drag in the demoscene.fbx file and click **fbx open** and select **All takes**.
+Now in the scene there should be the mime character, a "Rokoko actor" and a "Rokoko prop".
+The only thing you need to do to stream  
 
 ![](https://github.com/Rokoko/rokoko-studio-live-mobu/raw/master/Images/devices.PNG)
 
